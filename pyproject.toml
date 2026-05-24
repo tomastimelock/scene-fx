@@ -1,0 +1,73 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "scene-fx"
+version = "0.1.0"
+description = "25 temporal video effects (speed ramp, slow-mo, beat sync, echo, strobe) + 25 AI/CV deferred stubs for v0.2"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Trollfabriken AITrix AB", email = "dev@trollfabriken.se" }]
+keywords = ["video", "temporal", "speed-ramp", "slow-motion", "beat-sync", "effects", "scene"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Multimedia :: Video :: Conversion",
+]
+
+dependencies = [
+    "video-fx>=0.1",
+    "pydantic>=2.5",
+    "numpy>=1.24",
+    "Pillow>=10.0",
+    "opencv-python-headless>=4.8",
+    "ffmpeg-python>=0.2",
+]
+
+[project.optional-dependencies]
+audio = ["audio-arrange>=0.1"]
+lyrics = ["lyric-sync>=0.1"]
+librosa = ["librosa>=0.10"]
+ai = []
+dev = ["pytest>=7", "pytest-cov>=4", "ruff>=0.4", "build"]
+all = ["scene-fx[audio,lyrics,librosa]"]
+
+[project.scripts]
+scene-fx = "scene_fx.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/tomastimelock/scene-fx"
+Issues = "https://github.com/tomastimelock/scene-fx/issues"
+Source = "https://github.com/tomastimelock/scene-fx"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scene_fx"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/scene_fx/data/temporal_catalog.json" = "scene_fx/data/temporal_catalog.json"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501", "B007", "B008", "B905", "RUF012", "RUF059", "UP006", "UP007", "UP035", "SIM102", "SIM105", "SIM108", "E741"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.coverage.run]
+source = ["src/scene_fx"]
+branch = true

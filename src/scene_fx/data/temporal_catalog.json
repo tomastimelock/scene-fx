@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.0",
+  "package": "scene-fx",
+  "transition_count": 50,
+  "categories": [
+    "transitions_and_temporal",
+    "ai_cv_effects"
+  ],
+  "transitions": [
+    {
+      "name": "Speed Ramp",
+      "slug": "speed_ramp",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Slow Motion",
+      "slug": "slow_motion",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Fast Forward",
+      "slug": "fast_forward",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Reverse",
+      "slug": "reverse",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Boomerang Loop",
+      "slug": "boomerang_loop",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Strobe",
+      "slug": "strobe",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Flash Cut",
+      "slug": "flash_cut",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Motion Echo",
+      "slug": "motion_echo",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Frame Blend",
+      "slug": "frame_blend",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Time Slice",
+      "slug": "time_slice",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Time Freeze Subject",
+      "slug": "time_freeze_subject",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Poster Frame Hold",
+      "slug": "poster_frame_hold",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Jump Cut Stylizer",
+      "slug": "jump_cut_stylizer",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Match Cut Assist",
+      "slug": "match_cut_assist",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Beat Flash",
+      "slug": "beat_flash",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Lyric Pulse Video",
+      "slug": "lyric_pulse_video",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Loop Seam Smoother",
+      "slug": "loop_seam_smoother",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Freeze Zoom",
+      "slug": "freeze_zoom",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Instant Replay",
+      "slug": "instant_replay",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Rewind Glitch",
+      "slug": "rewind_glitch",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Hyperlapse",
+      "slug": "hyperlapse",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Timelapse",
+      "slug": "timelapse",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Echo Delay",
+      "slug": "echo_delay",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Temporal Smear",
+      "slug": "temporal_smear",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Beat Shake",
+      "slug": "beat_shake",
+      "categories": [
+        "transitions_and_temporal"
+      ]
+    },
+    {
+      "name": "Background Blur",
+      "slug": "background_blur",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Background Replace",
+      "slug": "background_replace",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Green Screen Key",
+      "slug": "green_screen_key",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Sky Replacement",
+      "slug": "sky_replacement",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Object Highlight",
+      "slug": "object_highlight",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Subject Outline",
+      "slug": "subject_outline",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Auto Reframe",
+      "slug": "auto_reframe",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Face Mosaic",
+      "slug": "face_mosaic",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "License Plate Blur",
+      "slug": "license_plate_blur",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Pose Skeleton Overlay",
+      "slug": "pose_skeleton_overlay",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Object Tracker Label",
+      "slug": "object_tracker_label",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Depth Fog",
+      "slug": "depth_fog",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Depth Parallax",
+      "slug": "depth_parallax",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Motion Trails Subject",
+      "slug": "motion_trails_subject",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Rotoscope Cutout",
+      "slug": "rotoscope_cutout",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Person Cutout Glow",
+      "slug": "person_cutout_glow",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Eye Zoom Auto",
+      "slug": "eye_zoom_auto",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Product Highlight",
+      "slug": "product_highlight",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Smart Scene Relight",
+      "slug": "smart_scene_relight",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Auto Color Match",
+      "slug": "auto_color_match",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Crowd Blur",
+      "slug": "crowd_blur",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Document Redaction",
+      "slug": "document_redaction",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Logo Detection Blur",
+      "slug": "logo_detection_blur",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Gesture Trigger Effect",
+      "slug": "gesture_trigger_effect",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Semantic Spotlight",
+      "slug": "semantic_spotlight",
+      "categories": [
+        "ai_cv_effects"
+      ],
+      "status": "deferred_v0_2"
+    }
+  ]
+}
